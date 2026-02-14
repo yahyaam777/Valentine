@@ -1,0 +1,96 @@
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    cursor: url('./images/pointer.png'), auto;
+}
+
+canvas {
+    width: 100%;
+    height: auto;
+    background: #111;
+}
+
+#valentinesButton {
+    display: none;
+    position: absolute;
+    background-color: #2d2dff;
+    border: 2px solid #2d2dff;
+    color: #fff;
+    cursor: pointer;
+    height: 50px;
+    font-size: 16px;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    border-radius: 10px;
+    top: calc(50% + 150px); /* Adjust based on canvas height and text position */
+    left: 50%;
+    transform: translateX(-50%);
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+  }
+
+  #valentinesButton:hover {
+    background-color: #1f1faa;
+    color: #eee;
+}
+
+#proposalBox {
+    display: none;
+    position: absolute;
+    top: calc(50% + 220px);
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 280px;
+    max-width: 90vw;
+    padding: 16px;
+    border: 2px solid #2d2dff;
+    border-radius: 12px;
+    background: rgba(17, 17, 17, 0.85);
+    color: #fff;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    text-align: center;
+    z-index: 2;
+}
+
+#proposalQuestion {
+    margin: 0 0 12px;
+    font-size: 20px;
+}
+
+#proposalActions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+
+#yesButton,
+#noButton {
+    height: 44px;
+    min-width: 90px;
+    border-radius: 10px;
+    border: 2px solid #2d2dff;
+    font-size: 16px;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    cursor: pointer;
+}
+
+#yesButton {
+    background-color: #2d2dff;
+    color: #fff;
+}
+
+#yesButton:hover {
+    background-color: #1f1faa;
+}
+
+#noButton {
+    background-color: #eee;
+    color: #222;
+}
+
+#proposalResult {
+    min-height: 24px;
+    margin: 12px 0 0;
+    color: #8fc7ff;
+    font-size: 18px;
+}
